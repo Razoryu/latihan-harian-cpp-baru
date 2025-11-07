@@ -1,0 +1,3 @@
+bubble 3 menit
+insertion 5 menit
+shell sort 14 menit
